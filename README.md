@@ -13,9 +13,9 @@
 <tr>
 <td valign="top">
 
-Software engineer and ML enthusiast, pianist and tennis player.
+Software engineer and ML enthusiast, also a tennis player.
 
-Looking for ways to apply my skills in adjacent fields like biology and make the world a better place.
+Looking for ways to apply skills in adjacent fields like biology and make the world a better place.
 
 </td>
 <td valign="top">
